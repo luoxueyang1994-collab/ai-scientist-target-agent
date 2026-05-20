@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Scientist Target Evidence Agent</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel input-panel">
+        <div class="title-row">
+          <h1>AI Scientist Target Evidence Agent</h1>
+          <span id="status" class="status">ready</span>
+        </div>
+        <textarea id="task">评估一下 TP53 作为一个心血管疾病靶点的潜在风险和可行性</textarea>
+        <textarea id="sequence" placeholder="可选：粘贴 AI 生成的蛋白序列，用 GPT-5.5 评估其自然界真实存在概率"></textarea>
+        <div class="controls">
+          <label><input id="inject" type="checkbox" /> 注入幻觉演示 Reviewer 回流</label>
+          <label><input id="verify" type="checkbox" checked /> 启用文献真实性反查</label>
+          <button id="run">Run</button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Agent Timeline</h2>
+          <pre id="trace"></pre>
+        </article>
+        <article class="panel">
+          <h2>Tool Evidence</h2>
+          <pre id="evidence"></pre>
+        </article>
+        <article class="panel">
+          <h2>Reviewer</h2>
+          <pre id="review"></pre>
+        </article>
+        <article class="panel">
+          <h2>Druggability</h2>
+          <pre id="druggability"></pre>
+        </article>
+        <article class="panel report">
+          <h2>Final Report</h2>
+          <pre id="report"></pre>
+        </article>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

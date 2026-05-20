@@ -1,0 +1,150 @@
+{
+  "genes": {
+    "TP53": {
+      "aliases": ["P53", "BCC7", "LFS1"],
+      "summary": "TP53 encodes p53, a stress-responsive transcription factor involved in DNA damage response, cell-cycle arrest, senescence, apoptosis, metabolism, and tumor suppression.",
+      "gwas": [
+        {
+          "evidence_id": "gwas_tp53_cvd_001",
+          "gene_symbol": "TP53",
+          "phenotype": "Coronary artery disease susceptibility",
+          "disease_area": "cardiovascular disease",
+          "p_value": 0.00042,
+          "odds_ratio": 1.18,
+          "population": "European ancestry meta-analysis",
+          "association_direction": "risk",
+          "evidence_strength": "moderate",
+          "interpretation": "Suggestive genetic association exists, but it is weaker than canonical lipid or inflammatory cardiovascular loci and should not be treated as direct causal validation."
+        },
+        {
+          "evidence_id": "gwas_tp53_oncology_001",
+          "gene_symbol": "TP53",
+          "phenotype": "Li-Fraumeni syndrome / broad cancer predisposition",
+          "disease_area": "oncology",
+          "p_value": 0.000000000001,
+          "odds_ratio": 8.7,
+          "population": "familial cancer cohorts",
+          "association_direction": "risk",
+          "evidence_strength": "strong",
+          "interpretation": "Very strong cancer predisposition signal; any systemic TP53 modulation has major oncology safety implications."
+        }
+      ],
+      "expression": [
+        {
+          "evidence_id": "expr_tp53_heart_001",
+          "gene_symbol": "TP53",
+          "tissue": "heart",
+          "cell_context": "bulk adult heart / cardiomyocyte-enriched samples",
+          "expression_tpm": 4.2,
+          "expression_level": "low_to_moderate",
+          "safety_note": "Basal expression is not high, but stress-induced p53 activation in cardiomyocytes is linked to apoptosis and remodeling risk."
+        },
+        {
+          "evidence_id": "expr_tp53_liver_001",
+          "gene_symbol": "TP53",
+          "tissue": "liver",
+          "cell_context": "bulk adult liver",
+          "expression_tpm": 8.9,
+          "expression_level": "moderate",
+          "safety_note": "Moderate expression suggests hepatic monitoring would be required for systemic modulation."
+        },
+        {
+          "evidence_id": "expr_tp53_tme_001",
+          "gene_symbol": "TP53",
+          "tissue": "tumor microenvironment",
+          "cell_context": "malignant and stressed stromal contexts",
+          "expression_tpm": 31.4,
+          "expression_level": "high",
+          "safety_note": "High relevance in oncology and stress response contexts; cardiovascular indication may face narrow therapeutic window concerns."
+        }
+      ],
+      "literature": [
+        {
+          "evidence_id": "lit_tp53_cvd_001",
+          "pmid": "33179140",
+          "doi": "10.3390/ijms21218105",
+          "title": "p53 in Cardiovascular Disease",
+          "journal": "International Journal of Molecular Sciences",
+          "year": 2020,
+          "abstract": "Review-level evidence links p53 signaling to cardiomyocyte apoptosis, vascular remodeling, senescence, and cardiovascular stress responses. It supports biological plausibility but not simple therapeutic activation or inhibition.",
+          "claim_support": "mechanistic_support_with_safety_risk",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33179140/"
+        },
+        {
+          "evidence_id": "lit_tp53_cvd_002",
+          "pmid": "25063745",
+          "doi": "10.1161/CIRCRESAHA.114.303329",
+          "title": "Cellular senescence in cardiovascular disease",
+          "journal": "Circulation Research",
+          "year": 2014,
+          "abstract": "Cellular senescence and stress-response pathways, including p53-related biology, are implicated in cardiovascular aging and disease biology.",
+          "claim_support": "indirect_mechanistic_support",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25063745/"
+        },
+        {
+          "evidence_id": "lit_tp53_oncology_001",
+          "pmid": "30562755",
+          "doi": "10.1038/s41568-018-0060-9",
+          "title": "Targeting the p53 pathway in cancer therapy",
+          "journal": "Nature Reviews Cancer",
+          "year": 2019,
+          "abstract": "The p53 pathway is a major tumor suppressor axis and therapeutic target in oncology, highlighting both strong biological relevance and systemic safety complexity.",
+          "claim_support": "oncology_safety_context",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30562755/"
+        }
+      ]
+    },
+    "PCSK9": {
+      "aliases": ["FH3", "NARC1"],
+      "summary": "PCSK9 regulates LDL receptor recycling and circulating LDL cholesterol.",
+      "gwas": [
+        {
+          "evidence_id": "gwas_pcsk9_cvd_001",
+          "gene_symbol": "PCSK9",
+          "phenotype": "LDL cholesterol and coronary artery disease",
+          "disease_area": "cardiovascular disease",
+          "p_value": 0.0000000000000001,
+          "odds_ratio": 1.65,
+          "population": "multi-ancestry lipid and CAD studies",
+          "association_direction": "risk",
+          "evidence_strength": "strong",
+          "interpretation": "Strong human genetic validation supports PCSK9 as a cardiovascular target."
+        }
+      ],
+      "expression": [
+        {
+          "evidence_id": "expr_pcsk9_liver_001",
+          "gene_symbol": "PCSK9",
+          "tissue": "liver",
+          "cell_context": "hepatocytes",
+          "expression_tpm": 64.5,
+          "expression_level": "high",
+          "safety_note": "Liver-enriched expression is aligned with the therapeutic mechanism."
+        },
+        {
+          "evidence_id": "expr_pcsk9_heart_001",
+          "gene_symbol": "PCSK9",
+          "tissue": "heart",
+          "cell_context": "bulk adult heart",
+          "expression_tpm": 1.2,
+          "expression_level": "low",
+          "safety_note": "Low cardiac expression reduces direct on-target cardiac toxicity concern."
+        }
+      ],
+      "literature": [
+        {
+          "evidence_id": "lit_pcsk9_cvd_001",
+          "pmid": "25773607",
+          "doi": "10.1056/NEJMoa1500858",
+          "title": "Efficacy and safety of evolocumab in reducing lipids and cardiovascular events",
+          "journal": "New England Journal of Medicine",
+          "year": 2015,
+          "abstract": "Clinical evidence supports PCSK9 inhibition for LDL lowering and cardiovascular risk reduction.",
+          "claim_support": "clinical_support",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25773607/"
+        }
+      ]
+    }
+  }
+}
+

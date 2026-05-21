@@ -52,7 +52,7 @@ class ResearchPlanner:
                 ),
             },
         ]
-        response = self.router.chat("planner", messages, temperature=0.0)
+        response = self.router.chat("planner", messages, temperature=1.0)
         tool_calls = parse_json_array(response.text)
         append_trace(
             state,

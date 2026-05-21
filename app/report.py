@@ -45,7 +45,7 @@ def _remote_write_report(state: dict[str, Any], router: ModelRouter) -> str:
             ),
         },
     ]
-    response = router.chat("writer", messages, temperature=0.2)
+    response = router.chat("writer", messages, temperature=1.0)
     append_trace(state, "writer.remote_report", {"model": response.model})
     return response.text
 
